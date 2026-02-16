@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Warehouse Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Warehouse Management System</h1>
+
+<div class="card">
+    <h2>Add Warehouse</h2>
+    <input id="w-name" placeholder="Warehouse Name">
+    <input id="w-location" placeholder="Location">
+    <button onclick="addWarehouse()">Add Warehouse</button>
+</div>
+
+<div class="card">
+    <h2>Add Product</h2>
+    <input id="p-name" placeholder="Product Name">
+    <input id="p-sku" placeholder="SKU">
+    <input id="p-qty" type="number" placeholder="Initial Quantity">
+    <input id="p-warehouse" type="number" placeholder="Warehouse ID">
+    <button onclick="addProduct()">Add Product</button>
+</div>
+
+<div class="card">
+    <h2>Inbound Stock</h2>
+    <input id="in-id" type="number" placeholder="Product ID">
+    <input id="in-qty" type="number" placeholder="Quantity">
+    <button onclick="inboundStock()">Add Stock</button>
+</div>
+
+<div class="card">
+    <h2>Outbound Stock</h2>
+    <input id="out-id" type="number" placeholder="Product ID">
+    <input id="out-qty" type="number" placeholder="Quantity">
+    <button onclick="outboundStock()">Remove Stock</button>
+</div>
+
+<div class="card">
+    <h2>View Products</h2>
+    <button onclick="loadProducts()">Load Products</button>
+    <table id="productTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>SKU</th>
+                <th>Qty</th>
+                <th>Warehouse</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<div class="card">
+    <h2>Transaction History</h2>
+    <input id="txn-product-id" placeholder="Optional Product ID">
+    <button onclick="loadTransactions()">Load Transactions</button>
+    <table id="txnTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Product</th>
+                <th>Type</th>
+                <th>Qty</th>
+                <th>Time</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<pre id="output"></pre>
+
+<script src="script.js"></script>
+</body>
+</html>
